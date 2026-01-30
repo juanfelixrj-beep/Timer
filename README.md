@@ -124,6 +124,10 @@ A interface foi projetada com foco em:
 - **Responsividade** - Ocupa 100% da viewport
 - **Visual apelativo** - Cores contrastantes e sombras para profundidade
 
+## Screenshot
+
+![Image](preview/image.png)
+
 ## 📋 Especificações Técnicas
 
 | Aspecto | Detalhe |

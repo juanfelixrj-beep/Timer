@@ -22,10 +22,10 @@ btn_actions.addEventListener("click", () => {
     if (!counting){
         counting = true
         make_count()
-        content = "Stop";
+        content = '<i class="bi bi-stop-fill"></i> Stop';
     }else{
         counting = false
-        content = "Start";
+        content = '<i class="bi bi-play-fill"></i> Start';
     }
     btn_actions.innerHTML = content;
 })
