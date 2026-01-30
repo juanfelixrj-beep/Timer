@@ -96,7 +96,10 @@ Implementa toda a lógica funcional do cronômetro:
 
 ## 🚀 Como Usar
 
-### Abrir a aplicação
+### Demo Online
+Você pode testar a aplicação online em: [https://timer-wznd.onrender.com](https://timer-wznd.onrender.com)
+
+### Abrir a aplicação localmente
 1. Abra o arquivo `index.html` em um navegador web moderno
 2. Você verá a interface do cronômetro com display em 0.00
 
@@ -180,4 +183,4 @@ Este é um projeto de código aberto para fins educacionais.
 
 ---
 
-**Desenvolvido com ❤️ como um projeto de prática em desenvolvimento web.**
+**Desenvolvido como um projeto de prática em desenvolvimento web.**
